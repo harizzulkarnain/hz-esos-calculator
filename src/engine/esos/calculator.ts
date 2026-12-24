@@ -1,6 +1,7 @@
 import {
   Decimal,
   ValidationError,
+  formatPrice,
   formatRM,
   positive,
   toDecimal,
@@ -126,8 +127,7 @@ function explain(
   netBenefit: Decimal,
   cash: Decimal,
 ): CalculationStep[] {
-  // Prices keep more than 2 decimals where they have them, such as high/low averages.
-  const price = (p: Decimal) => `RM${p.toFixed(Math.max(2, p.decimalPlaces()))}`;
+  const price = formatPrice;
   const count = v.units.toLocaleString('en-US');
   const lotFormula = benefit.lots
     .filter((l) => l.units > 0)

@@ -146,7 +146,7 @@ describe('one-year restriction after exercise', () => {
 describe('quantity limit', () => {
   it('blocks more than the available balance unless an administrator allows it', () => {
     const b = bal('2026-12-24', [{ date: '2024-02-01', units: 85_000 }]);
-    expect(() => planExercise(mcement, b, 15_001)).toThrow(/up to 15000 units/);
+    expect(() => planExercise(mcement, b, 15_001)).toThrow(/up to 15,000 options/);
     expect(planExercise(mcement, b, 15_000).exceedsAvailable).toBe(false);
     const r = planExercise({ ...mcement, allowExceedAvailable: true }, b, 15_001);
     expect(r.exceedsAvailable).toBe(true);

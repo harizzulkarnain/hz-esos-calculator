@@ -34,7 +34,7 @@ const NEW_OFFER =
 export const PUBLISHED_GRANTS: readonly PublishedGrant[] = [
   {
     id: 'mcement-2023-01',
-    name: 'MCEMENT, granted 31 January 2023',
+    name: 'MCEMENT, 31 Jan 2023 (RM2.29)',
     counter: 'MCEMENT',
     grantDate: '2023-01-31',
     expiryDate: '2032-03-29',
@@ -46,7 +46,7 @@ export const PUBLISHED_GRANTS: readonly PublishedGrant[] = [
   },
   {
     id: 'mcement-2023-03',
-    name: 'MCEMENT, granted 24 March 2023',
+    name: 'MCEMENT, 24 Mar 2023 (RM2.25)',
     counter: 'MCEMENT',
     grantDate: '2023-03-24',
     expiryDate: '2032-03-29',
@@ -61,7 +61,7 @@ export const PUBLISHED_GRANTS: readonly PublishedGrant[] = [
   },
   {
     id: 'ytl-2022-01',
-    name: 'YTL, granted 27 January 2022',
+    name: 'YTL, 27 Jan 2022 (RM0.46)',
     counter: 'YTL',
     grantDate: '2022-01-27',
     expiryDate: '2031-01-05',
@@ -76,7 +76,7 @@ export const PUBLISHED_GRANTS: readonly PublishedGrant[] = [
   },
   {
     id: 'ytl-2022-05',
-    name: 'YTL, granted 23 May 2022',
+    name: 'YTL, 23 May 2022 (RM0.49)',
     counter: 'YTL',
     grantDate: '2022-05-23',
     expiryDate: '2031-01-05',
@@ -91,7 +91,7 @@ export const PUBLISHED_GRANTS: readonly PublishedGrant[] = [
   },
   {
     id: 'ytl-2024-12',
-    name: 'YTL, granted 26 December 2024',
+    name: 'YTL, 26 Dec 2024 (RM2.12)',
     counter: 'YTL',
     grantDate: '2024-12-26',
     expiryDate: '2031-01-05',
@@ -106,7 +106,7 @@ export const PUBLISHED_GRANTS: readonly PublishedGrant[] = [
   },
   {
     id: 'mcement-2026-12',
-    name: 'MCEMENT, offered December 2026',
+    name: 'MCEMENT, Dec 2026 (RM3.89)',
     counter: 'MCEMENT',
     grantDate: '2026-12-18',
     expiryDate: '2032-03-29',
@@ -118,7 +118,7 @@ export const PUBLISHED_GRANTS: readonly PublishedGrant[] = [
   },
   {
     id: 'ytl-2026-12',
-    name: 'YTL, offered 10 December 2026',
+    name: 'YTL, 10 Dec 2026 (RM1.53)',
     counter: 'YTL',
     grantDate: '2026-12-10',
     expiryDate: '2031-01-05',

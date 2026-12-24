@@ -120,7 +120,7 @@ describe('full estimate', () => {
 
   it('refuses more units than are available after earlier exercises', () => {
     const holding = { allocation: 100_000, exercises: [{ date: '2024-02-01', units: 85_000 }] };
-    expect(() => estimateForGrant(input({ holding }), 15_001)).toThrow(/up to 15000/);
+    expect(() => estimateForGrant(input({ holding }), 15_001)).toThrow(/up to 15,000/);
     expect(estimateForGrant(input({ holding }), 15_000).units).toBe(15_000);
   });
 

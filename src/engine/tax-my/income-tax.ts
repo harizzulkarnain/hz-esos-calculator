@@ -15,6 +15,24 @@ export function getTaxTable(
   return table;
 }
 
+/**
+ * For exercise dates beyond the last published table, reuses the latest rates and marks them
+ * provisional. Earlier years are never substituted.
+ */
+export function getTaxTableOrProjection(
+  yearOfAssessment: number,
+  tables: readonly TaxYearTable[] = DEFAULT_TAX_TABLES,
+): { table: TaxYearTable; projectedFrom: number | null } {
+  const latest = [...tables].sort((a, b) => a.yearOfAssessment - b.yearOfAssessment).at(-1);
+  if (latest && yearOfAssessment > latest.yearOfAssessment) {
+    return {
+      table: { ...latest, yearOfAssessment, status: 'provisional' },
+      projectedFrom: latest.yearOfAssessment,
+    };
+  }
+  return { table: getTaxTable(yearOfAssessment, tables), projectedFrom: null };
+}
+
 /** Guards tables edited by an administrator. */
 export function validateTaxTable(table: TaxYearTable): void {
   const fail = (message: string): never => {

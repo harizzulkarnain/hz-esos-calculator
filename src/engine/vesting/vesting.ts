@@ -265,7 +265,7 @@ export function planExercise(
   if (exceedsAvailable && !grant.allowExceedAvailable) {
     fail(
       'units',
-      `You can exercise up to ${balance.available} units on ${balance.asOf}; ${units} were entered.`,
+      `You can exercise up to ${balance.available.toLocaleString('en-US')} options on this date.`,
     );
   }
   const lots: BenefitLot[] = [];

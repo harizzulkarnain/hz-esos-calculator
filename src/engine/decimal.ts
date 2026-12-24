@@ -50,6 +50,11 @@ export function wholeUnits(value: number, field: string): number {
   return value;
 }
 
+/** Per-share price: at least 2 decimals, more when the price has them. */
+export function formatPrice(value: Decimal): string {
+  return `RM${value.toFixed(Math.max(2, value.decimalPlaces()))}`;
+}
+
 /** Display only: rounds to sen. Never feed the result back into a calculation. */
 export function formatRM(value: Decimal): string {
   const rounded = value.toDecimalPlaces(2);
