@@ -1,6 +1,6 @@
 # YTL ESOS Exercise Calculator: calculation methodology
 
-Status: **draft for approval. No application code has been written.** Researched 23–24 December 2026.
+Status: **approved 24 December 2026; implemented in `src/engine`.** Researched 23–24 December 2026. Open items in section 6 still apply.
 
 This is an independent planning tool. It is not an official YTL, LHDN or Bursa Malaysia publication.
 
